@@ -38,7 +38,7 @@ app.use('/api/stats', require('./routes/stats'));
 
 // 健康检查
 app.get('/api/health', (req, res) => {
-  res.json({ status: 'ok', message: '智账本服务运行正常', timestamp: new Date().toISOString() });
+  res.json({ status: 'ok', message: '记账本服务运行正常', timestamp: new Date().toISOString() });
 });
 
 // 托管前端静态文件（Zeabur 单服务部署：前后端同域名）
@@ -69,7 +69,7 @@ app.use((err, req, res, next) => {
 // 启动本地服务（仅本地开发直接运行时；Vercel Serverless 下由 api/index.js 引入，不监听端口）
 if (require.main === module) {
   app.listen(PORT, () => {
-    console.log(`🚀 智账本服务已启动: http://localhost:${PORT}`);
+    console.log(`🚀 记账本服务已启动: http://localhost:${PORT}`);
     console.log(`📚 健康检查: http://localhost:${PORT}/api/health`);
     console.log(`🗄️  数据库: PostgreSQL${process.env.DATABASE_URL ? ' (Supabase)' : ' (本地)'}`);
     testConnection();

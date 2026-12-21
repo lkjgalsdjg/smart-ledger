@@ -1,5 +1,5 @@
 -- ============================================
--- 智账本 (Smart Ledger) PostgreSQL 建表脚本
+-- 记账本 (Smart Ledger) PostgreSQL 建表脚本
 -- 适用于 Supabase / 原生 PostgreSQL 12+
 -- 使用：Supabase 控制台 → SQL Editor → New query → 粘贴全部执行
 -- ============================================

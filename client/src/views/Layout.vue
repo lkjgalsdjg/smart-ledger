@@ -4,7 +4,7 @@
     <aside class="sidebar">
       <div class="logo">
         <span class="logo-icon">💰</span>
-        <span class="logo-text">智账本</span>
+        <span class="logo-text">记账本</span>
       </div>
 
       <nav class="nav">

@@ -2,7 +2,7 @@
   "name": "smart-ledger",
   "version": "2.0.0",
   "private": true,
-  "description": "智账本 - Vue3 + Express + PostgreSQL 全栈记账应用（Vercel 全栈部署）",
+  "description": "记账本 - Vue3 + Express + PostgreSQL 全栈记账应用（Vercel 全栈部署）",
   "scripts": {
     "start": "node server/src/app.js",
     "dev": "node --watch server/src/app.js",

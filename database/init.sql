@@ -1,5 +1,5 @@
 -- ============================================
--- 智账本 (Smart Ledger) 数据库初始化脚本
+-- 记账本 (Smart Ledger) 数据库初始化脚本
 -- MySQL 8.0+ / MariaDB 10.5+
 -- 注意：导入时请使用 utf8mb4 字符集，命令示例：
 --   mysql -u root --default-character-set=utf8mb4 < init.sql

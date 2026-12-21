@@ -1,7 +1,7 @@
 {
   "name": "smart-ledger-client",
   "version": "1.0.0",
-  "description": "智账本前端 - Vue 3 + Vite + ECharts",
+  "description": "记账本前端 - Vue 3 + Vite + ECharts",
   "type": "module",
   "scripts": {
     "dev": "vite --host 0.0.0.0",

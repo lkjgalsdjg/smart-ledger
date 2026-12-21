@@ -1,7 +1,7 @@
 {
   "name": "smart-ledger-server",
   "version": "2.0.0",
-  "description": "智账本后端服务 - Node.js + Express + PostgreSQL (Supabase)",
+  "description": "记账本后端服务 - Node.js + Express + PostgreSQL (Supabase)",
   "main": "src/app.js",
   "scripts": {
     "start": "node src/app.js",

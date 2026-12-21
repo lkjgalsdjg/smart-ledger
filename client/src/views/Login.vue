@@ -4,7 +4,7 @@
       <!-- 品牌区 -->
       <div class="brand">
         <div class="brand-icon">💰</div>
-        <h1>智账本</h1>
+        <h1>记账本</h1>
         <p>让每一分钱都花得明白</p>
       </div>
 
